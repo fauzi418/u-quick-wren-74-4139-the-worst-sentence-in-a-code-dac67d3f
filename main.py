@@ -28,6 +28,9 @@ def main():
     parser.add_argument("--output-dir", default=None)
     args = parser.parse_args()
 
+    # The bounty takes exactly one line of 1-280 characters.
+    assert 1 <= len(LINE) <= 280 and "\n" not in LINE
+
     target_dir = output_dir(args.output_dir)
     target_dir.mkdir(parents=True, exist_ok=True)
     target = target_dir / "entry.txt"
