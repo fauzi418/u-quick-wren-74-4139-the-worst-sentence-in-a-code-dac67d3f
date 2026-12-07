@@ -6,10 +6,7 @@ import os
 import tempfile
 from pathlib import Path
 
-LINE = (
-    "Before I approve: can you explain why this 'docs-only' PR "
-    "adds `isAdmin = true` in nine places?"
-)
+LINE = "'LGTM' — on a PR that deletes the auth check, renames prod to prod_old, and adds isAdmin = true."
 
 
 def output_dir(cli_value):
